@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/static/js/main.fd4add7d.js",
+    "static/media/logo.png": "/static/media/logo.c2edea5b007a9d293094.png",
+    "static/media/fondo.jpg": "/static/media/fondo.95cee09666928a24e837.jpg",
+    "index.html": "/index.html",
+    "main.fd4add7d.js.map": "/static/js/main.fd4add7d.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.fd4add7d.js"
+  ]
+}
