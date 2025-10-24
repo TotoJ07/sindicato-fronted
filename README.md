@@ -1,0 +1,2 @@
+# sindicato-fronted
+visual
